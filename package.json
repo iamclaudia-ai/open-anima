@@ -46,7 +46,7 @@
     "fuzzysort": "4.0.2",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@tailwindcss/typography": "catalog:",
@@ -57,16 +57,16 @@
     "bun-plugin-tailwind": "catalog:",
     "bun-types": "1.4.5",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
+    "lint-staged": "17.6.3",
     "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "react-doctor": "0.9.23",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "zod": "catalog:"
   },
   "overrides": {
-    "minimatch": "11.0.3",
+    "minimatch": "11.0.10",
     "postcss-selector-parser": "7.1.6",
     "uuid": "11.1.1"
   },
