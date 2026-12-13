@@ -21,6 +21,6 @@
     "lucide-react": "catalog:",
     "react-markdown": "catalog:",
     "remark-gfm": "4.0.1",
-    "xstate": "5.33.4"
+    "xstate": "5.33.5"
   }
 }
