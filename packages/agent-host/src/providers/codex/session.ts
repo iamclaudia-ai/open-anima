@@ -98,6 +98,11 @@ async function loadCodex(config: CodexProviderConfig, sessionId: string): Promis
     // Must spread process.env: the codex SDK documents that supplying `env`
     // stops it inheriting the parent environment entirely.
     env: animaSessionEnvWithProcess(sessionId),
+    // Nobody answers approval requests here, so `autoApprove: false` has to mean
+    // they are refused. Since Codex 0.180 the default reviewer for a
+    // workspace-write session is a model that can approve leaving the sandbox;
+    // with "user", `codex exec` turns those requests down.
+    config: { approvals_reviewer: "user" },
   });
 }
 
