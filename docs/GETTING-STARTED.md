@@ -22,7 +22,9 @@ Tauri's macOS prerequisites; nothing else does.
 
 **The watchdog updates Claude Code.** Every time it starts (step 4), the watchdog runs `claude update` on the `claude`
 it finds on your PATH, so sessions get the newest CLI (`packages/watchdog/src/claude-update.ts`). If you pin your
-Claude Code version, start the watchdog with `ANIMA_SKIP_CLAUDE_UPDATE=true` in its environment.
+Claude Code version, start the watchdog with `ANIMA_SKIP_CLAUDE_UPDATE=true` in its environment, and pin 2.1.326 or
+newer: the Agent SDK runtime sends Anima's MCP server to the CLI in a way that older versions refuse, so its sessions
+end at startup with an error saying so.
 
 **Use the native install.** `claude update` only updates Claude Code's native install (`~/.local/bin/claude`). With
 a Homebrew or npm install, the watchdog logs `Claude CLI update check failed` and starts anyway, so the CLI quietly
